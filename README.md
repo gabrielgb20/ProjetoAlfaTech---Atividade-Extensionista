@@ -8,8 +8,6 @@ Web-App gamificado para reforço da alfabetização (Ensino Fundamental I), dese
 - **RU:** 4379832  
 - **Curso:** CST em Gestão da Tecnologia da Informação (UNINTER)  
 - **Disciplina / entrega:** Atividade Extensionista II: Tecnologia Aplicada a Inclusão Digital - Projeto  
-- **Orientador(a):** *(preencher)*  
-- **Semestre / ano:** *(preencher)*  
 
 ## O que o sistema entrega (objetivos mensuráveis)
 
