@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AlfaTech - Alfabetização por meio da tecnologia gamificada" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; script-src 'self'; img-src 'self' data: blob:; connect-src 'self';" />
+  <meta name="theme-color" content="#152a45" />
+  <meta name="author" content="Gabriel Matheus Rodrigues Vieira" />
+  <title>AlfaTech — Entrar</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/estilo.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body data-pagina="login">
+  <div id="app">
+    <section id="tela-login" class="tela ativa" aria-label="Acesso ao sistema">
+      <div class="login-layout">
+        <header class="login-marca">
+          <span class="logo-icon ico-wrap ico-wrap--marca" data-ico="book" aria-hidden="true"></span>
+          <h1>AlfaTech</h1>
+          <p class="login-marca-tagline">Tecnologia na Alfabetização</p>
+        </header>
+
+        <div id="login-fase-escolha" class="login-fase">
+          <p class="login-pergunta">Como você acessa hoje?</p>
+          <div class="login-portal-grid">
+            <button type="button" class="login-portal-card login-portal-aluno" id="btn-portal-aluno" aria-describedby="desc-portal-aluno">
+              <span class="login-portal-icone ico-wrap" data-ico="backpack" aria-hidden="true"></span>
+              <span class="login-portal-titulo">Sou aluno(a)</span>
+              <span class="login-portal-texto" id="desc-portal-aluno">Jogar, ganhar pontos e acompanhar seu progresso.</span>
+            </button>
+            <button type="button" class="login-portal-card login-portal-professor" id="btn-portal-professor" aria-describedby="desc-portal-professor">
+              <span class="login-portal-icone ico-wrap" data-ico="chalkboard" aria-hidden="true"></span>
+              <span class="login-portal-titulo">Sou professor(a)</span>
+              <span class="login-portal-texto" id="desc-portal-professor">Painel pedagógico e dados salvos neste aparelho.</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="login-fase-aluno" class="login-fase login-fase-painel" hidden>
+          <div class="login-card login-card-aluno">
+            <h2 class="login-painel-titulo">Entrada do aluno</h2>
+            <p class="login-painel-sub">Use seu nome e turma ou escolha um aluno já registrado no banco de demonstração.</p>
+            <form id="form-login-aluno" class="form-login">
+              <label for="aluno-demo-select">Alunos no banco (demonstração)</label>
+              <select id="aluno-demo-select" class="input-select" autocomplete="off">
+                <option value="">— Selecionar preenche nome e turma —</option>
+              </select>
+              <label for="nome-aluno">Seu nome</label>
+              <input type="text" id="nome-aluno" name="nome" required placeholder="Digite seu nome" maxlength="80" autocomplete="name" />
+              <label for="turma-aluno">Turma</label>
+              <input type="text" id="turma-aluno" name="turma" placeholder="Ex: 2º ano A" maxlength="48" autocomplete="organization" />
+              <label class="checkbox-lembrar">
+                <input type="checkbox" id="lembrar-aluno" name="lembrar" />
+                Lembrar neste aparelho
+              </label>
+              <button type="submit" class="btn btn-primario">Entrar como aluno</button>
+            </form>
+            <button type="button" class="btn btn-voltar-login" id="btn-voltar-portal-aluno">← Escolher outro tipo de acesso</button>
+          </div>
+        </div>
+
+        <div id="login-fase-professor" class="login-fase login-fase-painel" hidden>
+          <div class="login-card login-card-professor">
+            <h2 class="login-painel-titulo login-painel-titulo-claro">Área do professor</h2>
+            <p class="login-painel-sub login-painel-sub-claro">Acesso para consultar dados salvos no navegador (sem enviar à internet).</p>
+            <form id="form-login-professor" class="form-login form-login-prof">
+              <label for="nome-professor">Seu nome</label>
+              <input type="text" id="nome-professor" name="nome" required placeholder="Nome ou como prefere ser chamado(a)" maxlength="80" autocomplete="name" />
+              <label for="turma-professor">Escola / identificação <span class="opcional-label">(opcional)</span></label>
+              <input type="text" id="turma-professor" name="turma" placeholder="Ex: Escola Municipal Sul" maxlength="48" autocomplete="organization" />
+              <label class="checkbox-lembrar checkbox-lembrar-claro">
+                <input type="checkbox" id="lembrar-professor" name="lembrar" />
+                Lembrar neste aparelho
+              </label>
+              <button type="submit" class="btn btn-primario btn-entrada-prof">Entrar como professor(a)</button>
+            </form>
+            <button type="button" class="btn btn-voltar-login btn-voltar-login-claro" id="btn-voltar-portal-professor">← Escolher outro tipo de acesso</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/dados.js"></script>
+  <script src="js/banco.js"></script>
+  <script src="js/icones.js"></script>
+  <script src="js/desenvolvedor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

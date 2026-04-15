@@ -1,0 +1,12 @@
+{
+  "name": "AlfaTech - Tecnologia na Alfabetização",
+  "short_name": "AlfaTech",
+  "description": "Web-App gamificado para reforço da alfabetização no Ensino Fundamental I. Desenvolvido por Gabriel Matheus Rodrigues Vieira (UNINTER — CST em ADS).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e4e7ec",
+  "theme_color": "#152a45",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "icons": []
+}

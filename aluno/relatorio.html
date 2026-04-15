@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AlfaTech — Meu desempenho" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; script-src 'self'; img-src 'self' data: blob:; connect-src 'self';" />
+  <meta name="theme-color" content="#152a45" />
+  <meta name="author" content="Gabriel Matheus Rodrigues Vieira" />
+  <title>AlfaTech — Meu desempenho</title>
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="stylesheet" href="../css/estilo.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body data-pagina="aluno-relatorio" data-alfatech-root="1">
+  <div id="app">
+    <section class="tela ativa">
+      <header class="header-app">
+        <a href="index.html" class="btn btn-voltar">← Voltar</a>
+        <h2>Meu Desempenho</h2>
+      </header>
+      <main class="relatorio-conteudo">
+        <div class="relatorio-acoes">
+          <button type="button" class="btn btn-export" id="export-relatorio-csv">Exportar CSV</button>
+        </div>
+        <div class="resumo-cards">
+          <div class="resumo-card">
+            <span class="resumo-valor" id="rel-atividades">0</span>
+            <span class="resumo-label">Atividades concluídas</span>
+          </div>
+          <div class="resumo-card">
+            <span class="resumo-valor" id="rel-pontos">0</span>
+            <span class="resumo-label">Pontos totais</span>
+          </div>
+        </div>
+        <div class="grafico-secao">
+          <h3>Conclusões por atividade</h3>
+          <div id="grafico-desempenho" class="grafico-barras"></div>
+        </div>
+        <div class="grafico-grid-duo">
+          <div class="grafico-secao">
+            <h3>Distribuição entre os jogos</h3>
+            <div id="grafico-distribuicao" class="grafico-extra" aria-live="polite"></div>
+          </div>
+          <div class="grafico-secao">
+            <h3>Evolução dos pontos (acumulado por dia)</h3>
+            <div id="grafico-evolucao" class="grafico-extra" aria-live="polite"></div>
+          </div>
+        </div>
+      </main>
+    </section>
+  </div>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/banco.js"></script>
+  <script src="../js/icones.js"></script>
+  <script src="../js/desenvolvedor.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

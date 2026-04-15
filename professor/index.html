@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AlfaTech — Área do professor" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; script-src 'self'; img-src 'self' data: blob:; connect-src 'self';" />
+  <meta name="theme-color" content="#152a45" />
+  <meta name="author" content="Gabriel Matheus Rodrigues Vieira" />
+  <title>AlfaTech — Professor</title>
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="stylesheet" href="../css/estilo.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body data-pagina="professor-menu" data-alfatech-root="1">
+  <div id="app">
+    <section class="tela ativa">
+      <header class="header-app header-professor-dash">
+        <div class="prof-dash-titulo">
+          <p class="prof-etiqueta">AlfaTech · Área pedagógica</p>
+          <h2>Olá, <span id="nome-professor-dashboard">Professor(a)</span></h2>
+          <p class="prof-escola-linha" id="prof-escola-display"></p>
+        </div>
+      </header>
+      <main class="menu-opcoes menu-opcoes-professor">
+        <a href="desempenho.html" class="card-opcao card-opcao-prof">
+          <span class="card-icon ico-wrap" data-ico="users"></span>
+          <h3>Desempenho dos alunos</h3>
+          <p>Tabela detalhada por tipo de atividade e exportação</p>
+        </a>
+        <a href="visao.html" class="card-opcao card-opcao-prof">
+          <span class="card-icon ico-wrap" data-ico="chart"></span>
+          <h3>Visão geral</h3>
+          <p>Indicadores, turmas e destaques do uso no aparelho</p>
+        </a>
+        <a href="ata.html" class="card-opcao card-opcao-prof">
+          <span class="card-icon ico-wrap" data-ico="fileLines"></span>
+          <h3>ATA / Registro</h3>
+          <p>Modelo de ata pedagógica ou de reunião (salva no navegador)</p>
+        </a>
+        <button type="button" class="card-opcao card-sair" id="btn-sair-professor">
+          <span class="card-icon ico-wrap" data-ico="logout"></span>
+          <h3>Sair</h3>
+        </button>
+      </main>
+    </section>
+  </div>
+
+  <script src="../js/dados.js"></script>
+  <script src="../js/banco.js"></script>
+  <script src="../js/icones.js"></script>
+  <script src="../js/desenvolvedor.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
